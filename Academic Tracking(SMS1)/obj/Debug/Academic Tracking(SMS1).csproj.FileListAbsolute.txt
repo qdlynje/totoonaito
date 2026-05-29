@@ -1,0 +1,48 @@
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\bin\Debug\Academic Tracking(SMS1).exe.config
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\bin\Debug\Academic Tracking(SMS1).exe
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\bin\Debug\Academic Tracking(SMS1).pdb
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\bin\Debug\BouncyCastle.Cryptography.dll
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\bin\Debug\Google.Protobuf.dll
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\bin\Debug\K4os.Compression.LZ4.dll
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\bin\Debug\K4os.Compression.LZ4.Streams.dll
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\bin\Debug\K4os.Hash.xxHash.dll
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\bin\Debug\MySql.Data.dll
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\bin\Debug\System.Buffers.dll
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\bin\Debug\System.Configuration.ConfigurationManager.dll
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\bin\Debug\System.IO.Pipelines.dll
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\bin\Debug\System.Memory.dll
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\bin\Debug\ZstdSharp.dll
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\bin\Debug\BouncyCastle.Cryptography.xml
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\bin\Debug\Google.Protobuf.pdb
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\bin\Debug\Google.Protobuf.xml
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\bin\Debug\K4os.Compression.LZ4.xml
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\bin\Debug\K4os.Compression.LZ4.Streams.xml
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\bin\Debug\K4os.Hash.xxHash.xml
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\bin\Debug\MySql.Data.xml
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\bin\Debug\System.Buffers.xml
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\bin\Debug\System.Configuration.ConfigurationManager.xml
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\bin\Debug\System.IO.Pipelines.xml
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\bin\Debug\System.Memory.xml
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\obj\Debug\Academic Tracking(SMS1).csproj.AssemblyReference.cache
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\obj\Debug\Academic Tracking(SMS1).csproj.SuggestedBindingRedirects.cache
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\obj\Debug\Academic Tracking(SMS1).exe.config
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\obj\Debug\Academic_Tracking_SMS1_.Login.resources
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\obj\Debug\Academic_Tracking_SMS1_.Properties.Resources.resources
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\obj\Debug\Academic Tracking(SMS1).csproj.GenerateResource.cache
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\obj\Debug\Academic Tracking(SMS1).csproj.CoreCompileInputs.cache
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\obj\Debug\Academic.28FF609A.Up2Date
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\obj\Debug\Academic Tracking(SMS1).exe
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\obj\Debug\Academic Tracking(SMS1).pdb
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\obj\Debug\Academic_Tracking_SMS1_.StudentGrades.resources
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\obj\Debug\Academic_Tracking_SMS1_.DashboardMain.resources
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\bin\Debug\DashboardMain.resx
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\bin\Debug\DashboardMain.cs
+C:\Users\Jv\source\repos\Academic Tracking(SMS1)\Academic Tracking(SMS1)\bin\Debug\DashboardMain.Designer.cs
